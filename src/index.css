@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #F6F6F6; 
+}
+ul {
+    list-style: none;
+}
+.leftfix {
+    float: left;
+}
+.rightfix {
+    float: right;
+}
+.clearfix::after {
+    display: block;
+    content: '';
+    clear: both;
+}

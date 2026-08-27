@@ -1,0 +1,180 @@
+{
+    "articles": [
+        {
+            "userInfo": {
+                "userId": "1",
+                "author": "Mark",
+                "imgUrl": "/images/003.jpg"
+            },
+            "articleId": "1",
+            "time": "2024年5月6日",
+            "read": 123,
+            "like": 99,
+            "commentsNumber": 5,
+            "title": "Unity WebGL 嵌入前端网页并通信",
+            "content": "HTML：结构的基础\nHTML（超文本标记语言）是网页的骨架。它定义了页面的结构和内容。通过使用标签，如<div>、<p>、<a>等，开发者可以创建从简单到复杂的网页布局。HTML5的引入带来了许多语义化标签，如<header>、<footer>、<article>，使得网页的结构更加清晰，有助于搜索引擎优化和可访问性。\n\nCSS：样式的魔法\nCSS（层叠样式表）为HTML结构增添了样式。通过CSS，开发者可以控制网页的视觉呈现，包括布局、颜色、字体等。现代CSS技术如Flexbox和Grid布局，使得创建响应式设计变得更加容易，确保网页在各种设备上都能有良好的展示效果。CSS变量和预处理器（如Sass和Less）进一步增强了样式表的可维护性和复用性。\n\nJavaScript：交互的动力\nJavaScript是前端开发的动力引擎。它使网页具有交互性，从简单的表单验证到复杂的单页应用（SPA）。现代JavaScript框架和库，如React、Vue.js和Angular，简化了复杂用户界面的开发过程。通过异步编程（如Promise和async/await）和API交互，JavaScript使得网页能够动态更新内容，而无需刷新页面。\n\n性能与优化\n前端开发不仅仅是实现功能，还包括优化性能。加载速度是用户体验的重要组成部分，开发者需要优化图像、压缩文件、使用CDN和缓存策略来减少加载时间。此外，代码分割和懒加载等技术可以帮助减少初始加载的负担，提高应用的响应速度。\n\n未来展望\n随着技术的不断进步，前端开发也在迅速发展。新的标准、框架和工具不断涌现，使得开发者能够创建更高效、更美观的网页应用。无论是初学者还是有经验的开发者，持续学习和适应变化都是这个领域成功的关键。\n\n前端开发是一个充满活力和挑战的领域，它在塑造现代网络体验中发挥着不可或缺的作用。通过掌握这些核心技术，开发者可以创造出令人印象深刻的网页应用，为用户提供卓越的体验。"
+        },
+        {
+            "userInfo": {
+                "userId": "2",
+                "author": "tony",
+                "imgUrl": "/images/003.jpg"
+            },
+            "articleId": "2",
+            "time": "2025年5月6日",
+            "read": 232,
+            "like": 198,
+            "commentsNumber": 5,
+            "title": "前端开发：打造现代网络体验的关键技术",
+            "content": "核心技术概览\nHTML：网页的基石\nHTML是前端开发的基础，负责定义网页的结构和内容。通过使用一系列标签，开发者可以构建出各种复杂的页面布局。HTML5的新特性，如语义化标签和本地存储，进一步增强了网页的功能和可访问性。\n\nCSS：赋予网页生命力\nCSS用于控制网页的视觉样式，包括布局、颜色和动画效果。现代CSS技术，如Flexbox和Grid布局，使得创建响应式设计变得更加简便，确保网页在各种设备上都能完美呈现。CSS还支持动画和过渡效果，为网页增添了动态元素。\n\nJavaScript：交互的核心\nJavaScript是前端开发的灵魂，通过它，网页可以实现动态交互。无论是简单的表单验证，还是复杂的单页应用，JavaScript都能胜任。借助现代框架和库，如React和Vue.js，开发者可以高效地构建复杂的用户界面。\n\n用户体验与性能优化\n前端开发不仅仅是实现功能，还需要关注用户体验和性能优化。加载速度、响应时间和视觉设计都是用户体验的重要组成部分。开发者通过优化图像、压缩代码、使用CDN和实现懒加载等技术，来提升网页的加载速度和性能。\n\n持续发展的领域\n前端开发是一个快速发展的领域，新技术和工具层出不穷。无论是响应式设计、渐进式Web应用（PWA），还是静态站点生成器，都在不断推动着前端开发的前进。开发者需要不断学习和适应，以跟上这个领域的变化。\n\n结语\n前端开发在创建现代网络体验中扮演着关键角色。通过掌握HTML、CSS和JavaScript等核心技术，开发者可以构建出功能强大且视觉吸引人的网页应用。随着技术的不断进步，前端开发将继续在塑造未来网络体验中发挥重要作用。"
+        },
+        {
+            "userInfo": {
+                "userId": "3",
+                "author": "六楼",
+                "imgUrl": "/images/003.jpg"
+            },
+            "articleId": "3",
+            "author": "六楼",
+            "time": "2025年2月6日",
+            "read": 239,
+            "like": 150,
+            "commentsNumber": 5,
+            "title": "后端开发：构建强大网络应用的核心力量",
+            "content": "核心技术概览\n服务器端编程语言\n后端开发通常使用多种编程语言来实现服务器端逻辑，如JavaScript（Node.js）、Python（Django、Flask）、Java（Spring）、Ruby（Ruby on Rails）和PHP等。这些语言各有优劣，开发者根据项目需求选择最合适的语言和框架。\n\n数据库管理\n数据库是后端开发的核心组成部分，用于存储和管理应用数据。关系型数据库（如MySQL、PostgreSQL）和非关系型数据库（如MongoDB、Redis）各有其应用场景。开发者需要掌握数据库设计、查询优化和数据建模，以确保数据的完整性和性能。\n\nAPI设计与开发\nAPI（应用程序接口）是后端与前端及其他服务通信的桥梁。RESTful API和GraphQL是当前流行的API设计风格，它们允许不同的系统之间进行数据交换和功能集成。良好的API设计能够提高系统的灵活性和可扩展性。\n\n性能与安全性\n性能优化\n后端性能直接影响应用的整体响应速度和用户体验。开发者通过缓存、负载均衡、异步处理和数据库优化等技术，提升系统的性能和可扩展性。此外，使用微服务架构和容器化（如Docker、Kubernetes）可以帮助更好地管理和部署应用。\n\n安全性\n安全性是后端开发的重要考量。开发者需要防范常见的安全威胁，如SQL注入、跨站脚本（XSS）和跨站请求伪造（CSRF）。使用HTTPS、身份验证（如OAuth、JWT）和数据加密等措施，保护用户数据和应用安全。\n\n持续集成与部署\n现代后端开发强调自动化和持续集成/持续部署（CI/CD）。通过工具如Jenkins、GitLab CI和GitHub Actions，开发者可以实现代码的自动化测试和部署，减少人为错误，提高开发效率。\n\n结语\n后端开发是构建强大网络应用的基石。通过掌握服务器端编程语言、数据库管理和API设计等核心技术，开发者能够创建可靠、安全且高性能的应用。随着技术的不断演进，后端开发将继续在推动网络应用的发展中发挥关键作用。"
+        }
+    ],
+    "comments": [
+        {
+            "articleId":"1",
+            "commentId": "SAvpdFDySgcZU-S--7F1y",
+            "imgUrl": "/images/003.jpg",
+            "username": "qwe",
+            "replys": [
+                {
+                    "replyId": "kdMcjoCOdpqSZs9qHO_Jc",
+                    "imgUrl": "/images/003.jpg",
+                    "username": "qwe",
+                    "like": 123,
+                    "content": "如果你希望使用嵌套的语法，可以考虑使用CSS预处理器，比如Sass（Syntactically Awesome Style Sheets）或Less。这些预处理器提供了嵌套功能，使代码更加模块化和易于维护。"
+                },
+                {
+                    "replyId": "ohRp3f95iicziSAkpqGt_",
+                    "imgUrl": "/images/003.jpg",
+                    "username": "ewqe",
+                    "like": 12,
+                    "content": "写得好"
+                }
+            ],
+            "like": 123,
+            "content": "如果你希望使用嵌套的语法，可以考虑使用CSS预处理器，比如Sass（Syntactically Awesome Style Sheets）或Less。这些预处理器提供了嵌套功能，使代码更加模块化和易于维护。"
+        },
+        {
+            "articleId":"1",
+            "commentId": "ZrnqrZEkqmmBNNH_tDFcA",
+            "imgUrl": "/images/003.jpg",
+            "username": "ewqe",
+            "replys": [
+                {
+                    "replyId": "kdMcjoCOdpqSZs9qHO_Jc",
+                    "imgUrl": "/images/003.jpg",
+                    "username": "qwe",
+                    "like": 123,
+                    "content": "如果你希望使用嵌套的语法，可以考虑使用CSS预处理器，比如Sass（Syntactically Awesome Style Sheets）或Less。这些预处理器提供了嵌套功能，使代码更加模块化和易于维护。"
+                },
+                {
+                    "replyId": "ohRp3f95iicziSAkpqGt_",
+                    "imgUrl": "/images/003.jpg",
+                    "username": "ewqe",
+                    "like": 12,
+                    "content": "回复　ewqe　：写得好"
+                }
+            ],
+            "like": 12,
+            "content": "写得好"
+        },
+        {
+            "articleId":"1",
+            "commentId": "9n8JgAW-rmYLP30wB6ih1",
+            "imgUrl": "/images/003.jpg",
+            "username": "asda",
+            "replys": [],
+            "like": 1,
+            "content": "在标准的CSS中，你不能像你展示的那样使用嵌套规则。CSS本身并不支持直接嵌套选择器，这种语法在原生CSS中是无效的。"
+        },
+        {
+            "articleId":"2",
+            "commentId": "5R-40MpClpUU8Fy8P2KSP",
+            "imgUrl": "/images/003.jpg",
+            "username": "实打实",
+            "replys": [],
+            "like": 1232,
+            "content": "确保CSS选择器的优先级足够高以覆盖内联样式。例如，使用!important可能会帮助你实现这一点，但尽量避免使用，因为它会使调试更加困难。"
+        },
+        {
+            "articleId":"2",
+            "commentId": "hV3GE6dJVC_DXom-66SPY",
+            "imgUrl": "/images/003.jpg",
+            "username": "驱蚊器",
+            "replys": [],
+            "like": 178,
+            "content": "写得好，太厉害了"
+        },
+        {
+            "articleId":"3",
+            "commentId": "xkZwt42CXAVNZcKvIrOi0",
+            "imgUrl": "/images/003.jpg",
+            "username": "驱蚊器",
+            "replys": [
+                {
+                    "replyId": "5jKBmcWLxvFSWhmisdrSr",
+                    "imgUrl": "/images/003.jpg",
+                    "username": "qwe",
+                    "like": 123,
+                    "content": "如果你希望使用嵌套的语法，可以考虑使用CSS预处理器，比如Sass（Syntactically Awesome Style Sheets）或Less。这些预处理器提供了嵌套功能，使代码更加模块化和易于维护。"
+                },
+                {
+                    "replyId": "TXYcXZh-2VxkAwxgQK_wk",
+                    "imgUrl": "/images/003.jpg",
+                    "username": "qwe",
+                    "like": 12,
+                    "content": "回复　ewqe　：JavaScript是前端开发的灵魂，通过它，网页可以实现动态交互。无论是简单的表单验证，还是复杂的单页应用，JavaScript都能胜任。借助现代框架和库，如React和Vue.js，开发者可以高效地构建复杂的用户界面。"
+                }
+            ],
+            "like": 178,
+            "content": "安全性是后端开发的重要考量。开发者需要防范常见的安全威胁，如SQL注入、跨站脚本（XSS）和跨站请求伪造（CSRF）。使用HTTPS、身份验证（如OAuth、JWT）和数据加密等措施，保护用户数据和应用安全。"
+        },
+        {
+            "articleId":"3",
+            "commentId": "CcKaEnRJQcIg6dNDCVSfz",
+            "imgUrl": "/images/003.jpg",
+            "username": "驱蚊器2",
+            "replys": [],
+            "like": 178,
+            "content": "性能与安全性性能优化后端性能直接影响应用的整体响应速度和用户体验。开发者通过缓存、负载均衡、异步处理和数据库优化等技术，提升系统的性能和可扩展性。此外，使用微服务架构和容器化（如Docker、Kubernetes）可以帮助更好地管理和部署应用。"
+        }
+    ],
+    "articlesAbout": [
+        {
+            "id": "1",
+            "author": "asdas",
+            "time": "2025年3月9日",
+            "title": "Unity WebGL 嵌入前端网页并通信",
+            "about": "HTML：结构的基础\nHTML（超文本标记语言）是网页的骨架。它定义了页面的结构和内容。通过使用标签，如<div>、<p>、<a>等，开发者可以创建从简单到复杂的网页布局。HTML5的引入带来了许多语义化标签，如<header>、<footer>、<article>，使得网页的结构更加清晰，有助于搜索引擎优化和可访问性。"
+        },
+        {
+            "id": "2",
+            "author": "阿瓦达",
+            "time": "2025年1月9日",
+            "title": "前端开发：打造现代网络体验的关键技术",
+            "about": "核心技术概览\nHTML：网页的基石\nHTML是前端开发的基础，负责定义网页的结构和内容。通过使用一系列标签，开发者可以构建出各种复杂的页面布局。HTML5的新特性，如语义化标签和本地存储，进一步增强了网页的功能和可访问性。\n"
+        },
+        {
+            "id": "3",
+            "author": "zxc",
+            "time": "2023年6月9日",
+            "title": "后端开发：构建强大网络应用的核心力量",
+            "about": "核心技术概览\n服务器端编程语言\n后端开发通常使用多种编程语言来实现服务器端逻辑，如JavaScript（Node.js）、Python（Django、Flask）、Java（Spring）、Ruby（Ruby on Rails）和PHP等。这些语言各有优劣，开发者根据项目需求选择最合适的语言和框架。"
+        }
+    ]
+}

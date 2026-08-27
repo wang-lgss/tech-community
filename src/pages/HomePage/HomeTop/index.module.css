@@ -1,0 +1,136 @@
+.topbar {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+.container {
+    width: 1000px;
+    height: 64px;
+    margin: 0 auto;
+}
+/* 头像和用户名 */
+.leftpart img {
+    width: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.leftpart {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    margin-right: 50px;
+}
+.leftpart span {
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+}
+.leftpart span:hover {
+    color: rgb(0, 183, 255);
+}
+/* 导航栏 */
+nav {
+    height: 64px;
+    display: flex;
+    align-items: center;
+}
+nav li {
+    margin-right: 30px;
+    float: left;
+    cursor: pointer;
+    color: white;
+}
+nav li a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+nav li a:hover {
+    color: rgb(0, 183, 255);
+}
+/*  输入框和控件 */
+.rightpart {
+    height: 64px;
+    line-height: 64px;
+    position: relative;
+    /* display: flex; */
+    /* align-items: center; */
+    font-size: 0;
+    
+}
+.rightpart ul {
+    color: white;
+    background-color: #3C393A;
+    position: absolute;
+    z-index: 2;
+    left: 16px;
+    top: 60px;
+    border-radius: 3px;
+    margin: 0;
+}
+.rightpart ul li {
+    line-height: 42px;
+    text-align: left;
+    width: 220px;
+    box-sizing: border-box;
+    padding: 0px 10px;
+    font-size: 13px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.rightpart ul li:hover {
+    background-color: #2d2a2a;
+}
+.rightpart button {
+    cursor: pointer;
+}
+.rightpart button:nth-of-type(1) {
+    height: 35px;
+    width: 70px;
+    color: white;
+    background-color: #333333;
+    border: 1px solid white;
+    border-radius: 3px;
+}
+.rightpart button:nth-of-type(1):hover {
+    border: 1px solid rgb(0, 183, 255);
+    color: rgb(0, 183, 255);
+}
+.rightpart button:nth-of-type(2) {
+    height: 35px;
+    width: 110px;
+    border-radius: 3px;
+    border: none;
+    background-color: #006afe;
+    color: white;
+}
+.rightpart button:nth-of-type(2):hover {
+    background-color: rgb(0, 183, 255);
+}
+.rightpart input {
+    box-sizing: border-box;
+    height: 35px;
+    width: 220px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: none;
+    border-radius: 3px;
+    color: white;
+    padding: 0 5px 0 30px;
+}
+.rightpart > * {
+    margin-right: 12px;
+    vertical-align: middle;
+}
+.rightpart .search {
+    position: relative;
+    left: 24px;
+    margin: 0;
+    color: white;
+}
+.rightpart .user {
+    margin: 0;
+    cursor: pointer;
+    color: white;
+}
+.rightpart .user:hover {
+    color: rgb(0, 183, 255);
+}

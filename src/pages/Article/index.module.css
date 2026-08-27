@@ -1,0 +1,261 @@
+.article {
+    margin-top: 100px;
+}
+
+.container {
+    width: 1000px;
+    min-height: 300px;
+    background-color: white;
+    margin: 0 auto;
+    padding: 50px;
+    position: relative;
+}
+/* #region文章部分 */
+.article .back {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.article .back button {
+    background-color: white;
+    padding: 5px 20px;
+    border: none;
+    cursor: pointer;
+}
+.article .back button:hover {
+    color: #3DC5F9;
+}
+.article .userclick {
+    position: fixed;
+    top: 300px;
+    left: 200px;
+}
+/* begin侧边固定按钮区 */
+.article .userclick li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.article .userclick li span {
+    font-size: 14px;
+}
+.article .userclick svg {
+    width: 25px;
+    height: 25px;
+    margin-right: 7px;
+    cursor: pointer;
+}
+.article .userclick svg:hover {
+    fill: #3DC5F9;
+}
+/* end侧边固定按钮区 */
+.article .title {
+    margin-bottom: 40px;
+}
+.article .title h1 {
+    font-size: 40px;
+}
+.article .about {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-bottom: 40px;
+}
+.article .about img {
+    width: 45px;
+    border-radius: 50%;
+}
+.article .about span:first-of-type {
+    margin: 0 20px;
+}
+.article .about span:last-of-type {
+    position: absolute;
+    right: 0;
+    font-size: 13px;
+}
+.article .about button {
+    background-color: transparent;
+    color: #3DC5F9;
+    border: 2px solid #3DC5F9;
+    border-radius: 3px;
+    padding: 5px 13px;
+    /* font-weight: bold; */
+    cursor: pointer;
+    font-size: 14px;
+}
+.article .about button:hover {
+    background-color: #3DC5F930;
+}
+.article .content pre {
+    font-family: "微软雅黑";
+    white-space: pre-wrap;
+    font-size: 16px;
+    line-height: 1.5em;
+}
+
+/* #endregion文章部分 */
+
+/* #region评论部分 */
+.comment {
+    margin-top: 100px;
+}
+.comment .title {
+    margin-bottom: 30px;
+}
+.comment .title h1{
+    font-size: 25px;
+}
+.comment .tip {
+    margin-bottom: 30px;
+}
+.comment .tip p {
+    font-size: 13px;
+    color: grey;
+}
+.comment .content li {
+    display: flex;
+    border-top: 1px solid rgba(0, 0, 0, 0.3);
+    padding-top: 15px;
+    margin-bottom: 20px;
+}
+.comment .content li .leftpart{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.comment .content li .leftpart img {
+    width: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.comment .content li .leftpart span {
+    max-width: 80px;
+    overflow: hidden; 
+    height: 20px;
+    text-overflow: ellipsis;
+    font-size: 13px;
+}
+.comment .content li .rightpart {
+    flex: 1;
+    padding: 10px 30px 0;
+}
+.comment .content li .rightpart .toppart p {
+    line-height: 1.4em;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+.comment .content li .rightpart .toppart .icons {
+    text-align: right;
+    font-size: 0;
+}
+.comment .content li .rightpart .toppart .icons svg{
+    width: 20px;
+    height: 20px;
+    margin-left: 15px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+.comment .content li .rightpart .toppart .icons span {
+    font-size: 12px;
+    vertical-align: middle;
+    margin-left: 3px;
+    
+}
+.comment .content li .rightpart .toppart .icons svg:hover {
+    fill: #3DC5F9;
+}
+
+
+.comment .content ul li:last-child {
+    margin-bottom: 0
+}
+.comment .content li .bottompart {
+    margin-top: 30px;
+}
+.comment .content li .bottompart li:last-child {
+    margin-bottom: 0;
+}
+.comment .content li .rightpart .bottompart img {
+    width: 50px;
+}
+.comment .content li .rightpart .bottompart .rightpart {
+    padding: 5px 0 0 13px;
+}
+.comment .content li .rightpart .bottompart .rightpart p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.comment .content li .rightpart .bottompart .rightpart .toppart {
+    margin-bottom: 0;
+}
+/* #endregion */
+
+/* #region评论框 */
+.comment .reply {
+    position: fixed;
+    bottom: 15px;
+    left: 50%; 
+    transform: translateX(-50%);
+    border-radius: 10px;
+    padding: 20px;
+    padding-bottom: 0;
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 1);
+}
+.comment .reply textarea {
+    width: 600px;
+    height: 120px;
+    /* 禁止手动拉伸 */
+    resize: none;
+    font-size: 16px;
+    line-height: 1.3em;
+    /* 取消聚集轮廓 */
+    outline: none;
+    border: none;
+}
+.comment .reply div {
+    text-align: right;
+    padding: 10px 0;
+    position: relative;
+    line-height: 40px;
+    font-size: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+.comment .reply button {
+    padding: 7px 15px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    border-radius: 3px;
+    border: 1px solid rgba(0, 0, 0, 1);
+    font-size: 13px;
+    margin-left: 15px;
+    vertical-align: middle;
+}
+.comment .reply button:hover {
+    background-color: rgba(0, 0, 0, 0.07);
+}
+.comment .reply span {
+    font-size: 14px;
+    position: absolute;
+    left: 0;
+    vertical-align: middle;
+}
+.commentcontroler {
+    margin-top: 80px;
+    text-align: right;
+}
+.commentcontroler button{
+    font-size: 16px;
+    background-color: #3DC5F9;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    width: 80px;
+    cursor: pointer;
+}
+.commentcontroler button:hover {
+    background-color: #00a9ec;
+}
+/* #endregion */

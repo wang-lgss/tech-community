@@ -1,0 +1,344 @@
+/* #region底部样式 */
+.container {
+    margin: 0 auto;
+    width: 1000px;
+    /* background-color: #F6F6F6;  */
+}
+
+.bottom {
+    margin-top: 20px;
+}
+
+/* tip部分 */
+.tip {
+    height: 30px;
+    text-align: left;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.tip span {
+    border-radius: 30px;
+    background-color: #887FF3;
+    color: white;
+    line-height: 25px;
+    padding: 0 7px;
+    margin-right: 10px;
+    font-size: 12px;
+}
+
+.tip p {
+    display: inline;
+}
+
+.tip button {
+    position: absolute;
+    background-color: transparent;
+    border: none;
+    right: 0;
+    cursor: pointer;
+}
+
+.main {
+    margin-top: 20px;
+}
+
+.main_leftpart {
+    margin-right: 10px;
+}
+
+/* 导航栏 */
+.main_bar {
+    height: 123px;
+    width: 600px;
+}
+
+.main_bar ul li {
+    display: flex;
+    align-items: center;
+    float: left;
+    line-height: 31px;
+    width: 110px;
+    margin: 0 10px 10px 0;
+    background-color: white;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.main_bar ul li:hover {
+    background-color: rgb(0, 0, 0, 0.1);
+}
+
+.main_bar ul li svg {
+    margin: 0 4px 0 8px;
+    width: 12px;
+    height: 12px;
+}
+
+/* 文章部分 */
+.articles {
+    width: 600px;
+    background-color: white;
+}
+
+.articles .topbar {
+    text-align: left;
+    line-height: 55px;
+    font-size: 20px;
+}
+
+.articles .topbar span {
+    height: 55px;
+    padding-bottom: 10px;
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+.articles .topbar .textchange {
+    color: rgb(0, 183, 255);
+    border-bottom: 3px solid rgb(0, 183, 255);
+}
+
+.articles .middlebar {
+    margin-top: 10px;
+}
+
+.articles .middlebar ul {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 12px;
+    padding: 0 30px;
+}
+
+.articles .middlebar ul li {
+    margin: 5px 5px 5px 0;
+    background-color: rgb(0, 183, 255, 0.05);
+    color: rgb(0, 183, 255);
+    padding: 2px 5px;
+    cursor: pointer;
+    transition: linear all 0.1s;
+}
+
+.articles .middlebar ul li:hover {
+    transform: scale(1.1);
+}
+
+.articles .content {
+    display: flex;
+    padding: 10px 30px;
+}
+
+.articles .content:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.articles .content .img {
+    height: 130px;
+}
+
+.articles .content .img img {
+    height: 130px;
+}
+
+.articles .content .text {
+    height: 130px;
+    margin-left: 20px;
+    position: relative;
+}
+
+.articles .content .text h2 {
+    font-size: 18px;
+    white-space: nowrap;
+    max-width: 346px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.articles .content .text p {
+    font-size: 14px;
+    margin-top: 10px;
+    max-height: 56px;
+}
+
+.articles .content .text .label {
+    position: absolute;
+    bottom: 0;
+}
+
+.articles .content .text .label span {
+    background-color: rgb(0, 183, 255, 0.05);
+    color: rgb(0, 183, 255);
+    margin-right: 10px;
+    padding: 2px 5px;
+    font-size: 13px;
+}
+
+/* ranking部分 */
+.main_ranking {
+    min-height: 200px;
+    width: 390px;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    height: 398px;
+}
+
+.list {
+    margin-bottom: 20px;
+}
+
+.list ul {
+    display: flex;
+}
+
+.list ul li {
+    font-size: 18px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.list ul li:not(.selectedlist):hover {
+    color: rgb(0, 183, 255);
+}
+
+.list ul .selectedlist {
+    font-weight: bold;
+}
+
+.endtime {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.endtime ul {
+    display: flex;
+}
+
+.endtime ul li {
+    cursor: pointer;
+    font-size: 12px;
+    padding: 0 20px;
+    border-right: 1px solid black;
+}
+
+.endtime ul .selectedendtime {
+    font-weight: bold;
+}
+
+.endtime ul li:not(.selectedendtime):hover {
+    color: rgb(0, 183, 255);
+}
+
+.endtime ul li:first-child {
+    padding-left: 0;
+}
+
+.endtime ul li:last-child {
+    padding-right: 0;
+    border: none;
+}
+
+.endtime span {
+    font-size: 12px;
+    position: absolute;
+    right: 0;
+}
+
+.chart .icon {
+    width: 16px;
+    height: 35px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chart ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    position: relative;
+    cursor: pointer;
+}
+
+.chart ul li:hover {
+    color: rgb(0, 183, 255);
+}
+
+.chart ul li img {
+    margin: 0 7px 0 15px;
+    width: 35px;
+    border-radius: 50%;
+}
+
+.chart ul li span {
+    font-size: 14px;
+}
+
+.chart ul li span:last-child {
+    position: absolute;
+    right: 0;
+}
+
+.more {
+    margin-top: 15px;
+    height: 150px;
+    background-color: white;
+    padding: 10px 30px;
+    box-sizing: border-box;
+    display: flex;
+}
+
+.more:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.more img {
+    height: 130px;
+}
+
+.more .textpart {
+    flex: 1;
+    /* background-color: aqua; */
+    margin-left: 20px;
+    position: relative;
+}
+
+.more h2 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    white-space: nowrap;
+    max-width: 346px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.more p {
+    font-size: 14px;
+    max-height: 56px;
+}
+
+.more .label {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.more .label span:not(:last-child) {
+    background-color: rgb(0, 183, 255, 0.05);
+    color: rgb(0, 183, 255);
+    margin-right: 10px;
+    padding: 2px 5px;
+    font-size: 13px;
+}
+
+.more .label span:last-child {
+    font-size: 13px;
+    position: absolute;
+    right: 0;
+}
+
+/* #endregion底部样式 */

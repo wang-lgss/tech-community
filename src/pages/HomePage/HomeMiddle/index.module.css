@@ -1,0 +1,127 @@
+/* #region中间样式 */
+/* 版心 */
+.container {
+    /* background-color: #F6F6F6; */
+    width: 1000px;
+    margin: 0 auto;
+}
+.middle {
+    padding: 10px 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    height: 398px;
+}
+/* 轮播图部分 */
+.middle .leftpart {
+    height: 398px;
+    width: 600px;
+    margin-right: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+}
+.middle .leftpart img {
+    width: 600px;
+    position: absolute;
+    transition: linear all 1s;
+}
+.middle .leftpart img.showimg {
+    opacity: 1;
+}
+.middle .leftpart img.hiddenimg {
+    opacity: 0;
+}
+.middle .leftpart ul {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+}
+.middle .leftpart ul li {
+    float: left;
+    background-color: rgba(0, 0, 0, 0.1);
+    width: 20px;
+    height: 10px;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+.middle .leftpart ul li:hover,
+.middle .leftpart .showli{
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.middle .leftpart .hiddenli{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+/* 文章列表 */
+.middle .rightpart {
+    height: 398px;
+    width: 390px;
+}
+.middle .rightpart div {
+    box-sizing: border-box;
+    padding: 10px 20px;
+    overflow: hidden;
+    height: 126px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: linear all 0.15s;
+}
+.middle .rightpart div:hover {
+    transform: scale(1.051);
+}
+.middle .rightpart h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* width: 350px; */
+}
+.middle .rightpart p {
+    line-height: 1.4em;
+    height: 38px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+.middle .rightpart span {
+    position: relative;
+    left: 215px;
+    font-size: 13px;
+}
+
+.middle .right_toppart,
+.middle .right_middlepart,
+.middle .rigth_bottompart {
+    background-image: url(/public/images/001.jpg);
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.8);
+    /* 加了和不加对::before，具体原因未知 */
+    position: relative;
+}
+.middle .right_middlepart {
+    background-image: url(/public/images/004.jpg);
+}
+.middle .rigth_bottompart {
+    background-image: url(/public/images/005.jpg);
+}
+.middle .right_toppart::before,
+.middle .right_middlepart::before,
+.middle .rigth_bottompart::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.4);
+    z-index: 0; 
+}
+.middle .rightpart div * {
+    position: relative;
+    z-index: 1;
+}
+.middle .rigth_bottompart {
+    margin: 0;
+}
+
+/* #endregion */
